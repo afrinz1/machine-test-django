@@ -1,0 +1,45 @@
+
+### CRUD OPERATIONS
+### list all students
+GET http://127.0.0.1:8000/students/
+
+###create student
+POST http://127.0.0.1:8000/students/
+Content-Type: application/json
+
+{
+    "name": "arun",
+    "roll_number":2,
+    "age":21,
+    "place":"Trivandrum",
+    "course":2
+}
+
+### Retrieve Student
+GET http://127.0.0.1:8000/students/1/
+
+### Update Student
+PATCH http://127.0.0.1:8000/students/1/
+Content-Type: application/json
+
+{
+    "place":"Kollam"
+}
+
+### Delete Studetn
+DELETE http://127.0.0.1:8000/students/2/
+
+### Authentication
+### login 
+POST http://127.0.0.1:8000/login/
+Content-Type: application/json
+
+{
+    "username":"afrin",
+    "password":"afrin"
+}
+
+### GET POST DELET ONLY for admins
+GET http://127.0.0.1:8000/students/1/
+# Authorization: Basic user user
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MTk3MjUzLCJpYXQiOjE3OTYxOTYwNTMsImp0aSI6ImMzZmI2MjgxMzYzYjQ4NzM4NjMyYjRjZDlhNDc2MTMxIiwidXNlcl9pZCI6IjEifQ.Vvj6o7b8USBrrwJI1F-Q5nhhxohVXuVhWyi9vEEWOcc
